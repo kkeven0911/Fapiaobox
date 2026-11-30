@@ -8,27 +8,27 @@
 
 ## 下载
 
-当前最新版本：**v1.21.10**
+当前最新版本：**v1.21.12**
 
-- GitHub：[FapiaoBox-Setup-1.21.10.exe](https://github.com/kkeven0911/Fapiaobox/releases/download/v1.21.10/FapiaoBox-Setup-1.21.10.exe)（完整安装包，201.8 MB）
-- GitCode 国内下载：[v1.21.10 发行版](https://gitcode.com/ssss33/FapiaoBox/releases/tag/v1.21.10)（完整安装包）
+- GitHub：[FapiaoBox-Setup-1.21.12.exe](https://github.com/kkeven0911/Fapiaobox/releases/download/v1.21.12/FapiaoBox-Setup-1.21.12.exe)（完整安装包，203.5 MB）
+- GitCode 国内下载：[v1.21.12 发行版](https://gitcode.com/ssss33/FapiaoBox/releases/tag/v1.21.12)（完整安装包）
 - 所有版本：[GitHub Releases](https://github.com/kkeven0911/Fapiaobox/releases)
 
 ## 校验
 
-- SHA-256：`d726d8374e3012e1573a8db60a3b4e5cda8e9d2fd88e6d89317217b63670fee1`
-- SHA-512：`sq3kQzbH8AFBrPLgTbnlnxFGDe37aI5VY1FtHkYb5CyMUacFqOONVJLXrstGKt6p8k+zT8YPEKMtqO6SPpyakQ==`
-- 大小：211654462 字节
+- SHA-256：`8cde3f704b72661e79d869b94e8a54c60e87110bd5dedb67703d2a170b215839`
+- SHA-512：`cSRZ/4fnh94q9CslRXN4NhLCSJC8V54uyNvHSbXV9zWs19i8XyAuPQY+ZoboLYjZFsEFTVQR56pLZKkgr5bMFg==`
+- 大小：213342578 字节
 
 每个 Release 附带 `latest.yml`，其中包含安装包的 SHA-512。如需手动核对，可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\FapiaoBox-Setup-1.21.10.exe -Algorithm SHA256
+Get-FileHash .\FapiaoBox-Setup-1.21.12.exe -Algorithm SHA256
 ```
 
 ## 安装
 
-1. 下载 `FapiaoBox-Setup-1.21.10.exe`；
+1. 下载 `FapiaoBox-Setup-1.21.12.exe`；
 2. 关闭正在运行的发票匣子（包括托盘里的进程）；
 3. 运行安装包，按提示覆盖安装；
 4. 覆盖安装通常保留原安装目录中的数据、备份和设置。升级前建议先复制整个安装目录（至少 `data`、`bak`、`config`）。
