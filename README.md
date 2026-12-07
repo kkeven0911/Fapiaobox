@@ -2,7 +2,7 @@
 
 本仓库只发布 Windows 桌面版安装包、更新清单和更新日志，不包含源代码。
 
-> GitHub 与 GitCode 均提供完整安装包，请只从这两个发布页下载。
+> 官网 [fapiaobox.download](https://fapiaobox.download) 提供官网直链下载；GitHub 与 GitCode 提供备用安装包。
 >
 > 当前安装包暂未做代码签名，Windows SmartScreen 可能提示“未知发布者”。请核对下方 SHA-256 后再安装。
 
@@ -10,6 +10,7 @@
 
 当前最新版本：**v2.21.18**
 
+- 官网（推荐）：[fapiaobox.download](https://fapiaobox.download)（点击即下载，不跳转）
 - GitHub：[FapiaoBox-Setup-2.21.18.exe](https://github.com/kkeven0911/Fapiaobox/releases/download/v2.21.18/FapiaoBox-Setup-2.21.18.exe)（完整安装包，201.9 MB）
 - GitCode 国内下载：[v2.21.18 发行版](https://gitcode.com/ssss33/FapiaoBox/releases/tag/v2.21.18)（完整安装包）
 - 所有版本：[GitHub Releases](https://github.com/kkeven0911/Fapiaobox/releases)
