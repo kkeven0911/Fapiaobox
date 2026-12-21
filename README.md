@@ -10,7 +10,7 @@
 
 - 官网（推荐）：[fapiaoxiazi.com](https://fapiaoxiazi.com)（点击即下载，不跳转）
 - GitHub：[FapiaoBox-Setup-2.24.1.exe](https://github.com/kkeven0911/Fapiaobox/releases/download/v2.24.1/FapiaoBox-Setup-2.24.1.exe)（完整安装包，202.6 MB）
-- GitCode 国内下载：[v2.24.1 发行版](https://gitcode.com/ssssss33/FapiaoBox/releases/tag/v2.24.1)（完整安装包）
+- GitCode 国内下载：[v2.24.1 发行版](https://gitcode.com/ssssss33/FapiaoBox/releases/v2.24.1)（完整安装包）
 - 所有版本：[GitHub Releases](https://github.com/kkeven0911/Fapiaobox/releases)
 
 ## 校验
