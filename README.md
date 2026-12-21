@@ -3,8 +3,6 @@
 本仓库只发布 Windows 桌面版安装包、更新清单和更新日志，不包含源代码。
 
 > 官网 [fapiaoxiazi.com](https://fapiaoxiazi.com) 提供官网直链下载；GitHub 与 GitCode 提供备用安装包。
->
-> 当前安装包暂未做代码签名，Windows SmartScreen 可能提示“未知发布者”。请核对下方 SHA-256 后再安装。
 
 ## 下载
 
